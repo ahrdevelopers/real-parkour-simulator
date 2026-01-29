@@ -1,0 +1,376 @@
+{
+    "LocalizationDataList": [
+        {
+            "code": "InGameTalk_Boss1_1",
+            "ZH_CN": "Right|Boss1|21|Hey, handsome, do you want to be as manly as me? Let's build muscle together!",
+            "EN": "",
+            "UseBMFont": 0
+        },
+        {
+            "code": "InGameTalk_Boss1_2",
+            "ZH_CN": "Left|player|29|Uh......",
+            "EN": "",
+            "UseBMFont": 0
+        },
+        {
+            "code": "InGameTalk_Boss1_3",
+            "ZH_CN": "Right|Boss1|21|You don't like me, do you?",
+            "EN": "",
+            "UseBMFont": 0
+        },
+        {
+            "code": "InGameTalk_Boss1_4",
+            "ZH_CN": "Left|Player|29|Don't get me wrong, sis. ......",
+            "EN": "",
+            "UseBMFont": 0
+        },
+        {
+            "code": "InGameTalk_Boss1_5",
+            "ZH_CN": "Right|Boss1|0| I'm ♂mad ♂at you♂.",
+            "EN": "",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero3_Name",
+            "ZH_CN": "Gray Knight",
+            "EN": "Gray Knight",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero5_Name",
+            "ZH_CN": "Bunny Mech",
+            "EN": "Bunny Mech",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero6_Name",
+            "ZH_CN": "Warrior",
+            "EN": "Warrior",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero7_Name",
+            "ZH_CN": "Red Fist",
+            "EN": "Red Fist",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero8_Name",
+            "ZH_CN": "Princess Molly",
+            "EN": "Princess Molly",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero10_Name",
+            "ZH_CN": "Dark Knight",
+            "EN": "Dark Knight",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero9_Name",
+            "ZH_CN": "Alice",
+            "EN": "Alice",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero11_Name",
+            "ZH_CN": "Bruce Lee",
+            "EN": "Bruce Lee",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero12_Name",
+            "ZH_CN": "XX-3000",
+            "EN": "XX-3000",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero13_Name",
+            "ZH_CN": "Hanayo",
+            "EN": "Hanayo",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero3_Info",
+            "ZH_CN": "Wearing heavy armor, perhaps silently guarding something.",
+            "EN": "Wearing heavy armor, perhaps silently guarding something.",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero5_Info",
+            "ZH_CN": "A magical robot from the future",
+            "EN": "A magical robot from the future",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero6_Info",
+            "ZH_CN": "The strongest female warrior of the Viking tribe",
+            "EN": "The strongest female warrior of the Viking tribe",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero7_Info",
+            "ZH_CN": "His expression looks quite playful",
+            "EN": "His expression looks quite playful",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero8_Info",
+            "ZH_CN": "This human princess carries the desire to slay the evil dragon",
+            "EN": "This human princess carries the desire to slay the evil dragon",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero10_Info",
+            "ZH_CN": "Perhaps transformed by the fallen gray knight",
+            "EN": "Perhaps transformed by the fallen gray knight",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero9_Info",
+            "ZH_CN": "The magical girl from the Neon Land who has crossed over",
+            "EN": "The magical girl from the Neon Land who has crossed over",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero11_Info",
+            "ZH_CN": "A legendary martial artist and kung fu film star",
+            "EN": "A legendary martial artist and kung fu film star",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero12_Info",
+            "ZH_CN": "Mechanical warrior, modified by a technological organization into a transforming mecha",
+            "EN": "Mechanical warrior, modified by a technological organization into a transforming mecha",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Hero13_Info",
+            "ZH_CN": "Adorable double ponytail loli girl",
+            "EN": "Adorable double ponytail loli girl",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Show_day1",
+            "ZH_CN": "Day 1",
+            "EN": "Day 1",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Show_day2",
+            "ZH_CN": "Day 2",
+            "EN": "Day 2",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Show_day3",
+            "ZH_CN": "Day 3",
+            "EN": "Day 3",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Show_day4",
+            "ZH_CN": "Day 4",
+            "EN": "Day 4",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Show_day5",
+            "ZH_CN": "Day 5",
+            "EN": "Day 5",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Show_day6",
+            "ZH_CN": "Day 6",
+            "EN": "Day 6",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Show_day7",
+            "ZH_CN": "Day 7",
+            "EN": "Day 7",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Text_Debris",
+            "ZH_CN": "Debris",
+            "EN": "Debris",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Text_Coin",
+            "ZH_CN": "Coin",
+            "EN": "Coin",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Skin_Lv0",
+            "ZH_CN": "Aged with History",
+            "EN": "Aged with History",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Skin_Lv1",
+            "ZH_CN": "Perfectly Flawless",
+            "EN": "Perfectly Flawless",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Skin_Lv2",
+            "ZH_CN": "Keep in Good Condition",
+            "EN": "Keep in Good Condition",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Skin_Lv3",
+            "ZH_CN": "Slightly Worn",
+            "EN": "Slightly Worn",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Skin_Lv4",
+            "ZH_CN": "Severely Worn",
+            "EN": "Severely Worn",
+            "UseBMFont": 0
+        },
+        {
+            "code": "WearValue",
+            "ZH_CN": "Wear rate",
+            "EN": "Wear rate",
+            "UseBMFont": 0
+        },
+        {
+            "code": "SkinTry_Lv0",
+            "ZH_CN": "Mythical",
+            "EN": "Mythical",
+            "UseBMFont": 0
+        },
+        {
+            "code": "SkinTry_Lv1",
+            "ZH_CN": "Common",
+            "EN": "Common",
+            "UseBMFont": 0
+        },
+        {
+            "code": "SkinTry_Lv2",
+            "ZH_CN": "Superior",
+            "EN": "Superior",
+            "UseBMFont": 0
+        },
+        {
+            "code": "SkinTry_Lv3",
+            "ZH_CN": "Rare",
+            "EN": "Rare",
+            "UseBMFont": 0
+        },
+        {
+            "code": "SkinTry_Lv4",
+            "ZH_CN": "Epic",
+            "EN": "Epic",
+            "UseBMFont": 0
+        },
+        {
+            "code": "SkinTry_Lv5",
+            "ZH_CN": "Legendary",
+            "EN": "Legendary",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Other_Str1",
+            "ZH_CN": "Collection requirements",
+            "EN": "Collection requirements",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Other_Str2",
+            "ZH_CN": "Collect all fragments to exchange for this character",
+            "EN": "Collect all fragments to exchange for this character",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Other_Str3",
+            "ZH_CN": "Rarity",
+            "EN": "Rarity",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Other_Str4",
+            "ZH_CN": "Coke jet pack, let you fly higher",
+            "EN": "Coke jet pack, let you fly higher",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Other_Str5",
+            "ZH_CN": "Human cannon, flying over great distances",
+            "EN": "Human cannon, flying over great distances",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Other_Str6",
+            "ZH_CN": "There are no video ads, please try again later",
+            "EN": "There are no video ads, please try again later",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Other_Str7",
+            "ZH_CN": "You've already picked it up!",
+            "EN": "You've already picked it up!",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Other_Str8",
+            "ZH_CN": "You can only restore your character when it's at a standstill!",
+            "EN": "You can only restore your character when it's at a standstill!",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Other_Str9",
+            "ZH_CN": "Not enough coins",
+            "EN": "Not enough coins",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Other_Str10",
+            "ZH_CN": "You have already received it today!",
+            "EN": "You have already received it today!",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Other_Str11",
+            "ZH_CN": "You have received all!",
+            "EN": "You have received all!",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Other_Str12",
+            "ZH_CN": "",
+            "EN": "",
+            "UseBMFont": 0
+        },
+        {
+            "code": "Other_Str13",
+            "ZH_CN": "",
+            "EN": "",
+            "UseBMFont": 0
+        },
+        {
+            "code": "LuckBoxUI_tip1",
+            "ZH_CN": "High quality skins must come out within [F1] times.",
+            "EN": "High quality skins must come out within [F1] times.",
+            "UseBMFont": 0
+        },
+        {
+            "code": "LoadUI_tip1",
+            "ZH_CN": "Decompressing resources. This operation does not consume traffic.",
+            "EN": "Decompressing resources. This operation does not consume traffic.",
+            "UseBMFont": 0
+        },
+        {
+            "code": "LoadUI_tip2",
+            "ZH_CN": "Loading...",
+            "EN": "Loading...",
+            "UseBMFont": 0
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+{
+    "PlatformSettingDataList": [
+        {
+            "ID": "WECHAT",
+            "UseShare": true,
+            "UseVideo": true,
+            "UseBanner": false,
+            "HouseAd": false,
+            "UseInterstitialAd": true,
+            "BannerSetting": ""
+        },
+        {
+            "ID": "QQ",
+            "UseShare": true,
+            "UseVideo": true,
+            "UseBanner": false,
+            "HouseAd": false,
+            "UseInterstitialAd": true,
+            "BannerSetting": ""
+        },
+        {
+            "ID": "TT",
+            "UseShare": true,
+            "UseVideo": true,
+            "UseBanner": false,
+            "HouseAd": false,
+            "UseInterstitialAd": true,
+            "BannerSetting": ""
+        },
+        {
+            "ID": "OPPO",
+            "UseShare": true,
+            "UseVideo": true,
+            "UseBanner": false,
+            "HouseAd": false,
+            "UseInterstitialAd": true,
+            "BannerSetting": ""
+        },
+        {
+            "ID": "VIVO",
+            "UseShare": true,
+            "UseVideo": true,
+            "UseBanner": false,
+            "HouseAd": false,
+            "UseInterstitialAd": true,
+            "BannerSetting": ""
+        },
+        {
+            "ID": "ANDROID",
+            "UseShare": false,
+            "UseVideo": true,
+            "UseBanner": false,
+            "HouseAd": false,
+            "UseInterstitialAd": false,
+            "ShareList": [
+                ""
+            ],
+            "Other": "",
+            "BannerSetting": "AppointUI_0_1|FeiTianBoxUI_0_1|ModelUI_0_1|GetRewardUI_0_1|CDKeyUI_0_1|TaskUI_0_1|LevelRewardUI_0_1|UserInfoUI_0_1|SkillRandomUI_0_1|OpenHongBaoUI_0_1|TryHeroSkinUI_0_1|TryTheSkinUI_0_1|SellUI_0_1|BaoZhuGiftUI_0_1|WeaponUpGradeUI_0_1|DrawerUI_0_1|RankInfoUI_0_1|DialUI_0_1|OffLineUI_0_1|WindowUI_0_1|ReviveUI_0_1|SignUI_0_1|MergeNewUI_0_1|EquitDetaiUI_0_1",
+            "LongBannerSetting": "AppointUI_0_1|FeiTianBoxUI_0_1|ModelUI_0_1|TaskActivityUI_0_1|GetRewardUI_0_1|CDKeyUI_0_1|TaskUI_0_1|LevelRewardUI_0_1|UserInfoUI_0_1|GridChestUI_0_1|SkillRandomUI_0_1|OpenHongBaoUI_0_1|TryHeroSkinUI_0_1|TryTheSkinUI_0_1|CoverUI_0_1|SellUI_0_1|BaoZhuGiftUI_0_1|WeaponUpGradeUI_0_1|DrawerUI_0_1|RankInfoUI_0_1|MergeNewUI_0_1|DialUI_0_1|OffLineUI_0_1|WindowUI_0_1|ReviveUI_0_1|SignUI_0_1|TreasureUI_0_1|WeaponStoreUI_0_1|GameOverUI_0_1|EquitDetaiUI_0_1",
+            "FeedBack": "PCM.Wx",
+            "LoadImageType": 1,
+            "ScreenRecording": false,
+            "ReviveType": 1,
+            "GetNewCarType": 1,
+            "TryNewCarType": 1,
+            "BiggerRoadType": 1,
+            "ShowHeroRes": true
+        }
+    ]
+}

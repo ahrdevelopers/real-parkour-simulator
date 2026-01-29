@@ -1,0 +1,84 @@
+{
+    "QuestDataList": [
+        {
+            "QuestID": "Login1",
+            "Weight": 0,
+            "QuestChineseName": "Daily Bonus",
+            "Requirement": "",
+            "RequirementValue": "",
+            "Bonus": "Coin_50"
+        },
+        {
+            "QuestID": "Login2",
+            "Weight": 0,
+            "QuestChineseName": "Daily Bonus",
+            "Requirement": "",
+            "RequirementValue": "",
+            "Bonus": "Hero_Hero11"
+        },
+        {
+            "QuestID": "Login3",
+            "Weight": 0,
+            "QuestChineseName": "Daily Bonus",
+            "Requirement": "",
+            "RequirementValue": "",
+            "Bonus": "SkinDebris_Hero10_5"
+        },
+        {
+            "QuestID": "Login4",
+            "Weight": 0,
+            "QuestChineseName": "Daily Bonus",
+            "Requirement": "",
+            "RequirementValue": "",
+            "Bonus": "Coin_100"
+        },
+        {
+            "QuestID": "Login5",
+            "Weight": 0,
+            "QuestChineseName": "Daily Bonus",
+            "Requirement": "",
+            "RequirementValue": "",
+            "Bonus": "SkinDebris_Hero9_5"
+        },
+        {
+            "QuestID": "Login6",
+            "Weight": 0,
+            "QuestChineseName": "Daily Bonus",
+            "Requirement": "",
+            "RequirementValue": "",
+            "Bonus": "Coin_100"
+        },
+        {
+            "QuestID": "Login7",
+            "Weight": 0,
+            "QuestChineseName": "Daily Bonus",
+            "Requirement": "",
+            "RequirementValue": "",
+            "Bonus": "Hero_Hero8"
+        },
+        {
+            "QuestID": "LoginAfterwards",
+            "Weight": 0,
+            "QuestChineseName": "Cycle rewards after 7 days",
+            "Requirement": "",
+            "RequirementValue": "",
+            "Bonus": "Coin_100"
+        },
+        {
+            "QuestID": "LoginAfterwards2",
+            "Weight": 0,
+            "QuestChineseName": "Day 7 Cycle Reward Reward (only lottery boxes are currently supported)",
+            "Requirement": "",
+            "RequirementValue": "",
+            "Bonus": "Chest_1"
+        },
+        {
+            "QuestID": "NewPlayerBox",
+            "Weight": 0,
+            "QuestChineseName": "",
+            "Requirement": "",
+            "RequirementValue": "",
+            "Bonus": "Hero_Hero5"
+        }
+    ]
+}

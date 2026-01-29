@@ -1,0 +1,214 @@
+{
+    "HeroDataList": [
+        {
+            "ID": "Hero3",
+            "CheseName": "Gray Knight",
+            "Rare": 1,
+            "IsCDN": false,
+            "FaceTex": "",
+            "Res": "",
+            "Condition": [
+                0
+            ],
+            "ConditionS": "Carrot Coin*100 or watch the video to get",
+            "IsTry": false,
+            "IsAI": true,
+            "AIWeight": 10,
+            "SkinProp": "",
+            "SkinInfoS": "Wearing heavy armor, perhaps silently guarding something",
+            "SkinBuffType": 0,
+            "SkinBuffNumber": 0,
+            "NeedCoin": 100,
+            "NeedSkinDebris": 8
+        },
+        {
+            "ID": "Hero5",
+            "CheseName": "Bunny Machine",
+            "Rare": 2,
+            "IsCDN": false,
+            "FaceTex": "",
+            "Res": "",
+            "Condition": [
+                3
+            ],
+            "ConditionS": "Carrot Coins*100 or Skin Fragments52",
+            "IsTry": true,
+            "IsAI": true,
+            "AIWeight": 10,
+            "SkinProp": "",
+            "SkinInfoS": "A magical robot from the future. Unlike a certain fat blue cat who likes to eat Dorayaki, he's much more agile.",
+            "SkinBuffType": 0,
+            "SkinBuffNumber": 0,
+            "NeedCoin": 800,
+            "NeedSkinDebris": 15
+        },
+        {
+            "ID": "Hero6",
+            "CheseName": "Viking warrior women.",
+            "Rare": 2,
+            "IsCDN": false,
+            "FaceTex": "",
+            "Res": "",
+            "Condition": [
+                3
+            ],
+            "ConditionS": "Watch a video to get",
+            "IsTry": false,
+            "IsAI": true,
+            "AIWeight": 10,
+            "SkinProp": "",
+            "SkinInfoS": "The most powerful princess of the Vikings, and of course, the most powerful warrior in the clan.",
+            "SkinBuffType": 0,
+            "SkinBuffNumber": 0,
+            "NeedCoin": 500,
+            "NeedSkinDebris": 10
+        },
+        {
+            "ID": "Hero7",
+            "CheseName": "Red Fist",
+            "Rare": 2,
+            "IsCDN": false,
+            "FaceTex": "",
+            "Res": "",
+            "Condition": [
+                3
+            ],
+            "ConditionS": "Share the game to get",
+            "IsTry": false,
+            "IsAI": true,
+            "AIWeight": 10,
+            "SkinProp": "",
+            "SkinInfoS": "His expression looks annoying. Maybe it's the cynicism that comes from having the power of immortality?",
+            "SkinBuffType": 0,
+            "SkinBuffNumber": 0,
+            "NeedCoin": 800,
+            "NeedSkinDebris": 15
+        },
+        {
+            "ID": "Hero8",
+            "CheseName": "Princess Molly",
+            "Rare": 4,
+            "IsCDN": true,
+            "FaceTex": "",
+            "Res": "",
+            "Condition": [
+                1
+            ],
+            "ConditionS": "Fragments Exchange",
+            "IsTry": true,
+            "IsAI": true,
+            "AIWeight": 1,
+            "SkinProp": "",
+            "SkinInfoS": "The human princess carries the desire to slay the evil dragon and heads to this maze, eager to reach the final point to gain power.",
+            "SkinBuffType": 0,
+            "SkinBuffNumber": 0,
+            "NeedCoin": 500,
+            "NeedSkinDebris": 30
+        },
+        {
+            "ID": "Hero10",
+            "CheseName": "Dark Knight",
+            "Rare": 3,
+            "IsCDN": false,
+            "FaceTex": "",
+            "Res": "",
+            "Condition": [
+                1
+            ],
+            "ConditionS": "Fragments Exchange",
+            "IsTry": true,
+            "IsAI": true,
+            "AIWeight": 10,
+            "SkinProp": "",
+            "SkinInfoS": "Maybe it's the Gray Knight of the Fallen who changes, and when what's dear to him is destroyed by an irresistible force, maybe he can let go of what's in his heart.",
+            "SkinBuffType": 0,
+            "SkinBuffNumber": 0,
+            "NeedCoin": 0,
+            "NeedSkinDebris": 30
+        },
+        {
+            "ID": "Hero9",
+            "CheseName": "Alice",
+            "Rare": 4,
+            "IsCDN": true,
+            "FaceTex": "",
+            "Res": "",
+            "Condition": [
+                1
+            ],
+            "ConditionS": "Fragments Exchange",
+            "IsTry": true,
+            "IsAI": true,
+            "AIWeight": 1,
+            "SkinProp": "",
+            "SkinInfoS": "The magical girl who traveled through the Neon Kingdom is very interested in this maze. Who said that you won’t meet cute JK girls in difficult mazes?",
+            "SkinBuffType": 0,
+            "SkinBuffNumber": 0,
+            "NeedCoin": 0,
+            "NeedSkinDebris": 30
+        },
+        {
+            "ID": "Hero11",
+            "CheseName": "Martial Arts Master",
+            "Rare": 3,
+            "IsCDN": true,
+            "FaceTex": "",
+            "Res": "",
+            "Condition": [
+                1
+            ],
+            "ConditionS": "Fragments Exchange",
+            "IsTry": true,
+            "IsAI": true,
+            "AIWeight": 10,
+            "SkinProp": "",
+            "SkinInfoS": "Legendary martial artist, kung fu movie star, founder of the Interceptor, fighting for justice.",
+            "SkinBuffType": 0,
+            "SkinBuffNumber": 0,
+            "NeedCoin": 0,
+            "NeedSkinDebris": 20
+        },
+        {
+            "ID": "Hero12",
+            "CheseName": "XX-3000",
+            "Rare": 4,
+            "IsCDN": true,
+            "FaceTex": "",
+            "Res": "",
+            "Condition": [
+                1
+            ],
+            "ConditionS": "Fragments Exchange",
+            "IsTry": true,
+            "IsAI": true,
+            "AIWeight": 1,
+            "SkinProp": "",
+            "SkinInfoS": "A mecha warrior, modified by a technological organization to become a transgender mecha, guarding the future with superior firepower and mobility.",
+            "SkinBuffType": 0,
+            "SkinBuffNumber": 0,
+            "NeedCoin": 0,
+            "NeedSkinDebris": 30
+        },
+        {
+            "ID": "Hero13",
+            "CheseName": "Flower Voice",
+            "Rare": 4,
+            "IsCDN": true,
+            "FaceTex": "",
+            "Res": "",
+            "Condition": [
+                1
+            ],
+            "ConditionS": "Fragments Exchange",
+            "IsTry": true,
+            "IsAI": true,
+            "AIWeight": 1,
+            "SkinProp": "",
+            "SkinInfoS": "Cute double ponytail loli girl, with mysterious magic power, bravely adventure and explore the fantasy world.",
+            "SkinBuffType": 0,
+            "SkinBuffNumber": 0,
+            "NeedCoin": 0,
+            "NeedSkinDebris": 30
+        }
+    ]
+}

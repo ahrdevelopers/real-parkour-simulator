@@ -1,0 +1,67 @@
+{
+    "PropDataList": [
+        {
+            "ID": "Speed",
+            "Name": "Aerial acceleration.",
+            "Info": "Speed UP.",
+            "Res": "",
+            "Weight": 1000
+        },
+        {
+            "ID": "Time",
+            "Name": "Shorten Time",
+            "Info": "当前用时减去10S",
+            "Res": "",
+            "Weight": 1000
+        },
+        {
+            "ID": "JumpHeight",
+            "Name": "Bunny Hopping",
+            "Info": "Spring in the leg",
+            "Res": "",
+            "Weight": 1000
+        },
+        {
+            "ID": "JumpTwice",
+            "Name": "Double Jump",
+            "Info": "You can jump in the air again.",
+            "Res": "",
+            "Weight": 1000
+        },
+        {
+            "ID": "KeepAir",
+            "Name": "Levitation.",
+            "Info": "Slowly land",
+            "Res": "",
+            "Weight": 700
+        },
+        {
+            "ID": "TimeSlow",
+            "Name": "Time slows down.",
+            "Info": "The flow of time slows down",
+            "Res": "",
+            "Weight": 1000
+        },
+        {
+            "ID": "AirSprint",
+            "Name": "Rocket Dash",
+            "Info": "You can charge forward again in the air",
+            "Res": "",
+            "Weight": 1000
+        },
+        {
+            "ID": "Heart",
+            "Name": "Revive",
+            "Info": "One more chance to revive",
+            "Res": "",
+            "Weight": 500
+        },
+        {
+            "ID": "IceFloor",
+            "Name": "Ice Floor",
+            "Info": "A floor will appear to prevent the player from falling",
+            "Res": "",
+            "Weight": 500
+        }
+    ]
+}

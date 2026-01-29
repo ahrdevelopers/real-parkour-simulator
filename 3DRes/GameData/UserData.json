@@ -1,0 +1,48 @@
+{
+    "user": {
+        "coin": 0,
+        "name": "玩家",
+        "area": "未知",
+        "icon": "",
+        "id": "",
+        "shareCount": 0,
+        "invitFriendsCount": 0,
+        "diamond": 0,
+        "nowTime": 0,
+        "nowGuide": "",
+        "nowGuideStep": 0,
+        "dialTime": 0,
+        "offLineTime": 0,
+        "loginDay": 0,
+        "loginTimes": 0,
+        "gameTime": 0,
+        "videoCount": 0,
+        "lastUpTime": 0,
+        "skinUId": "20230629",
+        "itemList": [
+            {
+                "id": "Hero3",
+                "type": "Hero",
+                "count": 1,
+                "data": "",
+                "tableID": "",
+                "buyCount": 0,
+                "rare": 1,
+                "level": 0.5,
+                "res": "",
+                "uuid": "20230629"
+            }
+        ],
+        "levelData": {
+            "now": "",
+            "maxLv": "",
+            "win": 0,
+            "fail": 0,
+            "room": ""
+        },
+        "signData": {
+            "nowDay": 1,
+            "isDay": false
+        }
+    }
+}

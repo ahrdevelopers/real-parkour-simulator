@@ -1,0 +1,220 @@
+{
+    "LotteryDataList": [
+        {
+            "LotteryID": "Chest_1_1",
+            "Weight": 4,
+            "Limit": "",
+            "Bonus": "Hero_Hero5",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_1_1",
+            "Weight": 4,
+            "Limit": "",
+            "Bonus": "Hero_Hero6",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_1_1",
+            "Weight": 2,
+            "Limit": "",
+            "Bonus": "Hero_Hero7",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_1_1",
+            "Weight": 4,
+            "Limit": "",
+            "Bonus": "Hero_Hero3",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_1_1",
+            "Weight": 70,
+            "Limit": "",
+            "Bonus": "SkinDebris_Random",
+            "Amount1": 1,
+            "Amount2": 2
+        },
+        {
+            "LotteryID": "Chest_1_2",
+            "Weight": 1,
+            "Limit": "",
+            "Bonus": "Coin_10",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_2_1",
+            "Weight": 4,
+            "Limit": "",
+            "Bonus": "Hero_Hero7",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_2_1",
+            "Weight": 1,
+            "Limit": "",
+            "Bonus": "Hero_Hero8",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_2_1",
+            "Weight": 2,
+            "Limit": "",
+            "Bonus": "Hero_Hero9",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_2_1",
+            "Weight": 1,
+            "Limit": "",
+            "Bonus": "Hero_Hero10",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_2_1",
+            "Weight": 2,
+            "Limit": "",
+            "Bonus": "Hero_Hero11",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_2_1",
+            "Weight": 1,
+            "Limit": "",
+            "Bonus": "Hero_Hero12",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_2_1",
+            "Weight": 1,
+            "Limit": "",
+            "Bonus": "Hero_Hero13",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_2_1",
+            "Weight": 8,
+            "Limit": "",
+            "Bonus": "Hero_Hero6",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_2_1",
+            "Weight": 4,
+            "Limit": "",
+            "Bonus": "Hero_Hero5",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_2_1",
+            "Weight": 50,
+            "Limit": "",
+            "Bonus": "SkinDebris_Random",
+            "Amount1": 2,
+            "Amount2": 3
+        },
+        {
+            "LotteryID": "Chest_2_1",
+            "Weight": 35,
+            "Limit": "",
+            "Bonus": "SkinDebris_Random",
+            "Amount1": 3,
+            "Amount2": 4
+        },
+        {
+            "LotteryID": "Chest_2_2",
+            "Weight": 1,
+            "Limit": "",
+            "Bonus": "Coin_100",
+            "Amount1": 1,
+            "Amount2": 1
+        },
+        {
+            "LotteryID": "Chest_2Low_1",
+            "Weight": 1,
+            "Limit": "",
+            "Bonus": "Hero_Hero8",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_2Low_1",
+            "Weight": 1,
+            "Limit": "",
+            "Bonus": "Hero_Hero9",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_2Low_1",
+            "Weight": 3,
+            "Limit": "",
+            "Bonus": "Hero_Hero10",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_2Low_1",
+            "Weight": 3,
+            "Limit": "",
+            "Bonus": "Hero_Hero11",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_2Low_1",
+            "Weight": 1,
+            "Limit": "",
+            "Bonus": "Hero_Hero12",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_2Low_1",
+            "Weight": 1,
+            "Limit": "",
+            "Bonus": "Hero_Hero13",
+            "Amount1": 1,
+            "Amount2": 0
+        },
+        {
+            "LotteryID": "Chest_2Low_2",
+            "Weight": 1,
+            "Limit": "",
+            "Bonus": "Coin_100",
+            "Amount1": 1,
+            "Amount2": 1
+        },
+        {
+            "LotteryID": "Chest_hight1_1",
+            "Weight": 1,
+            "Limit": "",
+            "Bonus": "SkinDebris_Random",
+            "Amount1": 2,
+            "Amount2": 5
+        },
+        {
+            "LotteryID": "Chest_hight1_1",
+            "Weight": 0,
+            "Limit": "",
+            "Bonus": "Coin_10",
+            "Amount1": 1,
+            "Amount2": 1
+        }
+    ]
+}
